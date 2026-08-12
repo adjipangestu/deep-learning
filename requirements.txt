@@ -1,0 +1,2 @@
+numpy==1.26.4 pandas scipy matplotlib scikit-learn jupyterlab ipykernel
+streamlit joblib plotly openpyxl tensorflow medmnist
